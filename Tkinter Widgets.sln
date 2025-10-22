@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Tkinter Widgets", "Tkinter Widgets.pyproj", "{7C23D6EF-9BEC-4EC5-A389-04E4B8D0E416}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7C23D6EF-9BEC-4EC5-A389-04E4B8D0E416}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C23D6EF-9BEC-4EC5-A389-04E4B8D0E416}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {53A76DEB-96BE-4043-8F63-D9898230A7A4}
+	EndGlobalSection
+EndGlobal
